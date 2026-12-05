@@ -1,6 +1,6 @@
-numpy
-scipy
-matplotlib
-openpiv
-opencv-python
-jupyter
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+pytest>=7
+# Optional, only for scripts/openpiv_tutorial.py:
+# openpiv>=0.25
