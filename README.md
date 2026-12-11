@@ -1,6 +1,6 @@
 # piv-bluffbody-npr
 
-[![tests](https://github.com/NicholasCallum22/piv-bluffbody-npr/actions/workflows/tests.yml/badge.svg)](https://github.com/NicholasCallum22/piv-bluffbody-npr/actions/workflows/tests.yml)
+[![tests](https://github.com/PrathipatiNischal/piv-bluffbody-npr/actions/workflows/tests.yml/badge.svg)](https://github.com/PrathipatiNischal/piv-bluffbody-npr/actions/workflows/tests.yml)
 
 Particle image velocimetry (PIV), written to be read and checked. The pipeline uses
 FFT cross-correlation, multi-pass window offsetting, sub-pixel Gaussian peak fitting and
